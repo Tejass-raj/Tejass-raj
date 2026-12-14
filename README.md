@@ -1,4 +1,3 @@
-@@ -1,16 +1,28 @@
 ## Hi there 👋
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tejass-raj"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=tejass-raj&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193427043%3Fu%3Dcb63a6431ea2800284151b8c2f36c0a8a9f7ea7d%26v%3D4&mode=light&v=2026-11-11" />
